@@ -1,0 +1,4 @@
+enum AppErrorCode {
+  genericError,
+  favoritesSaveError,
+}

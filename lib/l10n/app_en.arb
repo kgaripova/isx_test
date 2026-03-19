@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appTitle": "Catalog Viewer",
+  "searchHint": "Search by title…",
+  "categoryLabel": "Category",
+  "idLabel": "ID",
+  "priceLabel": "Price",
+  "ratingLabel": "Rating",
+  "retry": "Retry",
+  "emptyCatalogTitle": "Nothing here yet",
+  "emptyCatalogBody": "The catalog is empty.",
+  "emptySearchTitle": "No matches",
+  "emptySearchBody": "Try a different search term.",
+  "loadErrorTitle": "Couldn’t load catalog",
+  "loadErrorBody": "Please try again.",
+  "favoritesSaveErrorToast": "Error while toggling favorite. Please try again."
+}
